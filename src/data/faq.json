@@ -1,0 +1,42 @@
+[
+  {
+    "q": {
+      "id": "Apakah perusahaan ini melayani penjualan langsung ke konsumen?",
+      "en": "Does the company sell directly to consumers?"
+    },
+    "a": {
+      "id": "Saat ini penjualan dilakukan melalui distributor resmi. Fitur toko online sedang dalam pengembangan.",
+      "en": "Currently sales are conducted through official distributors. Our online store feature is under development."
+    }
+  },
+  {
+    "q": {
+      "id": "Bagaimana cara menjadi distributor resmi?",
+      "en": "How can I become an official distributor?"
+    },
+    "a": {
+      "id": "Anda dapat menghubungi tim kemitraan kami melalui halaman kontak untuk informasi lebih lanjut.",
+      "en": "You can contact our partnership team through the contact page for further information."
+    }
+  },
+  {
+    "q": {
+      "id": "Apakah perusahaan membuka lowongan kerja?",
+      "en": "Does the company have job openings?"
+    },
+    "a": {
+      "id": "Ya, silakan kunjungi halaman Karier kami untuk melihat lowongan yang tersedia.",
+      "en": "Yes, please visit our Career page to view available openings."
+    }
+  },
+  {
+    "q": {
+      "id": "Bagaimana cara mengunduh laporan tahunan?",
+      "en": "How can I download the annual report?"
+    },
+    "a": {
+      "id": "Laporan tahunan tersedia di halaman Informasi Publik dan Pusat Unduhan.",
+      "en": "The annual report is available on the Public Information and Download Center pages."
+    }
+  }
+]

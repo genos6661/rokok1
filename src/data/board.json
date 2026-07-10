@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "Bambang Wijaya Kusuma",
+    "role": {
+      "id": "Presiden Direktur",
+      "en": "President Director"
+    },
+    "photo": "https://picsum.photos/seed/board1/500/600",
+    "bio": {
+      "id": "Bambang Wijaya Kusuma telah berkarier di industri manufaktur dan consumer goods selama lebih dari 20 tahun. Bergabung dengan perusahaan sejak 2005, beliau berperan penting dalam transformasi strategi bisnis dan penguatan tata kelola perusahaan.",
+      "en": "Bambang Wijaya Kusuma has built a career in the manufacturing and consumer goods industry for more than 20 years. Joining the company since 2005, they have played a key role in business strategy transformation and corporate governance strengthening."
+    }
+  },
+  {
+    "id": 2,
+    "name": "Dewi Anggraini Putri",
+    "role": {
+      "id": "Wakil Presiden Direktur",
+      "en": "Vice President Director"
+    },
+    "photo": "https://picsum.photos/seed/board2/500/600",
+    "bio": {
+      "id": "Dewi Anggraini Putri telah berkarier di industri manufaktur dan consumer goods selama lebih dari 20 tahun. Bergabung dengan perusahaan sejak 2005, beliau berperan penting dalam transformasi strategi bisnis dan penguatan tata kelola perusahaan.",
+      "en": "Dewi Anggraini Putri has built a career in the manufacturing and consumer goods industry for more than 20 years. Joining the company since 2005, they have played a key role in business strategy transformation and corporate governance strengthening."
+    }
+  },
+  {
+    "id": 3,
+    "name": "Hendra Setiawan",
+    "role": {
+      "id": "Direktur Operasional",
+      "en": "Operations Director"
+    },
+    "photo": "https://picsum.photos/seed/board3/500/600",
+    "bio": {
+      "id": "Hendra Setiawan telah berkarier di industri manufaktur dan consumer goods selama lebih dari 20 tahun. Bergabung dengan perusahaan sejak 2005, beliau berperan penting dalam transformasi strategi bisnis dan penguatan tata kelola perusahaan.",
+      "en": "Hendra Setiawan has built a career in the manufacturing and consumer goods industry for more than 20 years. Joining the company since 2005, they have played a key role in business strategy transformation and corporate governance strengthening."
+    }
+  },
+  {
+    "id": 4,
+    "name": "Siti Rahmawati",
+    "role": {
+      "id": "Direktur Keuangan",
+      "en": "Finance Director"
+    },
+    "photo": "https://picsum.photos/seed/board4/500/600",
+    "bio": {
+      "id": "Siti Rahmawati telah berkarier di industri manufaktur dan consumer goods selama lebih dari 20 tahun. Bergabung dengan perusahaan sejak 2005, beliau berperan penting dalam transformasi strategi bisnis dan penguatan tata kelola perusahaan.",
+      "en": "Siti Rahmawati has built a career in the manufacturing and consumer goods industry for more than 20 years. Joining the company since 2005, they have played a key role in business strategy transformation and corporate governance strengthening."
+    }
+  },
+  {
+    "id": 5,
+    "name": "Agus Prasetyo",
+    "role": {
+      "id": "Direktur Pemasaran",
+      "en": "Marketing Director"
+    },
+    "photo": "https://picsum.photos/seed/board5/500/600",
+    "bio": {
+      "id": "Agus Prasetyo telah berkarier di industri manufaktur dan consumer goods selama lebih dari 20 tahun. Bergabung dengan perusahaan sejak 2005, beliau berperan penting dalam transformasi strategi bisnis dan penguatan tata kelola perusahaan.",
+      "en": "Agus Prasetyo has built a career in the manufacturing and consumer goods industry for more than 20 years. Joining the company since 2005, they have played a key role in business strategy transformation and corporate governance strengthening."
+    }
+  },
+  {
+    "id": 6,
+    "name": "Linda Kartika Sari",
+    "role": {
+      "id": "Direktur SDM",
+      "en": "HR Director"
+    },
+    "photo": "https://picsum.photos/seed/board6/500/600",
+    "bio": {
+      "id": "Linda Kartika Sari telah berkarier di industri manufaktur dan consumer goods selama lebih dari 20 tahun. Bergabung dengan perusahaan sejak 2005, beliau berperan penting dalam transformasi strategi bisnis dan penguatan tata kelola perusahaan.",
+      "en": "Linda Kartika Sari has built a career in the manufacturing and consumer goods industry for more than 20 years. Joining the company since 2005, they have played a key role in business strategy transformation and corporate governance strengthening."
+    }
+  },
+  {
+    "id": 7,
+    "name": "Rudi Hartono",
+    "role": {
+      "id": "Komisaris Utama",
+      "en": "President Commissioner"
+    },
+    "photo": "https://picsum.photos/seed/board7/500/600",
+    "bio": {
+      "id": "Rudi Hartono telah berkarier di industri manufaktur dan consumer goods selama lebih dari 20 tahun. Bergabung dengan perusahaan sejak 2005, beliau berperan penting dalam transformasi strategi bisnis dan penguatan tata kelola perusahaan.",
+      "en": "Rudi Hartono has built a career in the manufacturing and consumer goods industry for more than 20 years. Joining the company since 2005, they have played a key role in business strategy transformation and corporate governance strengthening."
+    }
+  },
+  {
+    "id": 8,
+    "name": "Maya Puspita Dewi",
+    "role": {
+      "id": "Komisaris Independen",
+      "en": "Independent Commissioner"
+    },
+    "photo": "https://picsum.photos/seed/board8/500/600",
+    "bio": {
+      "id": "Maya Puspita Dewi telah berkarier di industri manufaktur dan consumer goods selama lebih dari 20 tahun. Bergabung dengan perusahaan sejak 2005, beliau berperan penting dalam transformasi strategi bisnis dan penguatan tata kelola perusahaan.",
+      "en": "Maya Puspita Dewi has built a career in the manufacturing and consumer goods industry for more than 20 years. Joining the company since 2005, they have played a key role in business strategy transformation and corporate governance strengthening."
+    }
+  }
+]

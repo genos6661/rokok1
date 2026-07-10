@@ -1,0 +1,1168 @@
+[
+  {
+    "id": 1,
+    "sku": "NCG-1001",
+    "name": "Garis",
+    "category": "Kretek",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "/src/assets/img/garis.png",
+    "gallery": [
+      "https://picsum.photos/seed/product1a/800/800",
+      "https://picsum.photos/seed/product1b/800/800",
+      "https://picsum.photos/seed/product1c/800/800",
+      "https://picsum.photos/seed/product1d/800/800"
+    ],
+    "variants": [
+      "Original",
+      "Menthol"
+    ],
+    "weight": "16 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "sku": "NCG-1002",
+    "name": "Sidra",
+    "category": "Kretek",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "/src/assets/img/sidra.png",
+    "gallery": [
+      "https://picsum.photos/seed/product2a/800/800",
+      "https://picsum.photos/seed/product2b/800/800",
+      "https://picsum.photos/seed/product2c/800/800",
+      "https://picsum.photos/seed/product2d/800/800"
+    ],
+    "variants": [
+      "Filter",
+      "Kretek"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "sku": "NCG-1003",
+    "name": "Tembakau Raja 3",
+    "category": "Mild",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1563493676-04071c5f467b?w=900&q=80&sig=3",
+    "gallery": [
+      "https://picsum.photos/seed/product3a/800/800",
+      "https://picsum.photos/seed/product3b/800/800",
+      "https://picsum.photos/seed/product3c/800/800",
+      "https://picsum.photos/seed/product3d/800/800"
+    ],
+    "variants": [
+      "Merah",
+      "Biru",
+      "Mild"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "sku": "NCG-1004",
+    "name": "Sari Nusa 4",
+    "category": "Filter",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1564493676-04071c5f467b?w=900&q=80&sig=4",
+    "gallery": [
+      "https://picsum.photos/seed/product4a/800/800",
+      "https://picsum.photos/seed/product4b/800/800",
+      "https://picsum.photos/seed/product4c/800/800",
+      "https://picsum.photos/seed/product4d/800/800"
+    ],
+    "variants": [
+      "Original",
+      "Menthol"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "sku": "NCG-1005",
+    "name": "Kretek Legend 5",
+    "category": "Mild",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1565493676-04071c5f467b?w=900&q=80&sig=5",
+    "gallery": [
+      "https://picsum.photos/seed/product5a/800/800",
+      "https://picsum.photos/seed/product5b/800/800",
+      "https://picsum.photos/seed/product5c/800/800",
+      "https://picsum.photos/seed/product5d/800/800"
+    ],
+    "variants": [
+      "Filter",
+      "Kretek"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "sku": "NCG-1006",
+    "name": "Garuda Kretek 6",
+    "category": "Kretek",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1566493676-04071c5f467b?w=900&q=80&sig=6",
+    "gallery": [
+      "https://picsum.photos/seed/product6a/800/800",
+      "https://picsum.photos/seed/product6b/800/800",
+      "https://picsum.photos/seed/product6c/800/800",
+      "https://picsum.photos/seed/product6d/800/800"
+    ],
+    "variants": [
+      "Merah",
+      "Biru",
+      "Mild"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "sku": "NCG-1007",
+    "name": "Mahkota Tembakau 7",
+    "category": "Filter",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1567493676-04071c5f467b?w=900&q=80&sig=7",
+    "gallery": [
+      "https://picsum.photos/seed/product7a/800/800",
+      "https://picsum.photos/seed/product7b/800/800",
+      "https://picsum.photos/seed/product7c/800/800",
+      "https://picsum.photos/seed/product7d/800/800"
+    ],
+    "variants": [
+      "Original",
+      "Menthol"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "sku": "NCG-1008",
+    "name": "Kretek Agung 8",
+    "category": "Mild",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1568493676-04071c5f467b?w=900&q=80&sig=8",
+    "gallery": [
+      "https://picsum.photos/seed/product8a/800/800",
+      "https://picsum.photos/seed/product8b/800/800",
+      "https://picsum.photos/seed/product8c/800/800",
+      "https://picsum.photos/seed/product8d/800/800"
+    ],
+    "variants": [
+      "Filter",
+      "Kretek"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "sku": "NCG-1009",
+    "name": "Cengkeh Mas 9",
+    "category": "Kretek",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1569493676-04071c5f467b?w=900&q=80&sig=9",
+    "gallery": [
+      "https://picsum.photos/seed/product9a/800/800",
+      "https://picsum.photos/seed/product9b/800/800",
+      "https://picsum.photos/seed/product9c/800/800",
+      "https://picsum.photos/seed/product9d/800/800"
+    ],
+    "variants": [
+      "Merah",
+      "Biru",
+      "Mild"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "sku": "NCG-1010",
+    "name": "Nusantara Gold 10",
+    "category": "Filter",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1570493676-04071c5f467b?w=900&q=80&sig=10",
+    "gallery": [
+      "https://picsum.photos/seed/product10a/800/800",
+      "https://picsum.photos/seed/product10b/800/800",
+      "https://picsum.photos/seed/product10c/800/800",
+      "https://picsum.photos/seed/product10d/800/800"
+    ],
+    "variants": [
+      "Original",
+      "Menthol"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "sku": "NCG-1011",
+    "name": "Tembakau Raja 11",
+    "category": "Mild",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1571493676-04071c5f467b?w=900&q=80&sig=11",
+    "gallery": [
+      "https://picsum.photos/seed/product11a/800/800",
+      "https://picsum.photos/seed/product11b/800/800",
+      "https://picsum.photos/seed/product11c/800/800",
+      "https://picsum.photos/seed/product11d/800/800"
+    ],
+    "variants": [
+      "Filter",
+      "Kretek"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "sku": "NCG-1012",
+    "name": "Sari Nusa 12",
+    "category": "Kretek",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1572493676-04071c5f467b?w=900&q=80&sig=12",
+    "gallery": [
+      "https://picsum.photos/seed/product12a/800/800",
+      "https://picsum.photos/seed/product12b/800/800",
+      "https://picsum.photos/seed/product12c/800/800",
+      "https://picsum.photos/seed/product12d/800/800"
+    ],
+    "variants": [
+      "Merah",
+      "Biru",
+      "Mild"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "sku": "NCG-1013",
+    "name": "Kretek Legend 13",
+    "category": "Filter",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1573493676-04071c5f467b?w=900&q=80&sig=13",
+    "gallery": [
+      "https://picsum.photos/seed/product13a/800/800",
+      "https://picsum.photos/seed/product13b/800/800",
+      "https://picsum.photos/seed/product13c/800/800",
+      "https://picsum.photos/seed/product13d/800/800"
+    ],
+    "variants": [
+      "Original",
+      "Menthol"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "sku": "NCG-1014",
+    "name": "Garuda Kretek 14",
+    "category": "Mild",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1574493676-04071c5f467b?w=900&q=80&sig=14",
+    "gallery": [
+      "https://picsum.photos/seed/product14a/800/800",
+      "https://picsum.photos/seed/product14b/800/800",
+      "https://picsum.photos/seed/product14c/800/800",
+      "https://picsum.photos/seed/product14d/800/800"
+    ],
+    "variants": [
+      "Filter",
+      "Kretek"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "sku": "NCG-1015",
+    "name": "Mahkota Tembakau 15",
+    "category": "Kretek",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1575493676-04071c5f467b?w=900&q=80&sig=15",
+    "gallery": [
+      "https://picsum.photos/seed/product15a/800/800",
+      "https://picsum.photos/seed/product15b/800/800",
+      "https://picsum.photos/seed/product15c/800/800",
+      "https://picsum.photos/seed/product15d/800/800"
+    ],
+    "variants": [
+      "Merah",
+      "Biru",
+      "Mild"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "sku": "NCG-1016",
+    "name": "Kretek Agung 16",
+    "category": "Filter",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1576493676-04071c5f467b?w=900&q=80&sig=16",
+    "gallery": [
+      "https://picsum.photos/seed/product16a/800/800",
+      "https://picsum.photos/seed/product16b/800/800",
+      "https://picsum.photos/seed/product16c/800/800",
+      "https://picsum.photos/seed/product16d/800/800"
+    ],
+    "variants": [
+      "Original",
+      "Menthol"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "sku": "NCG-1017",
+    "name": "Cengkeh Mas 17",
+    "category": "Mild",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1577493676-04071c5f467b?w=900&q=80&sig=17",
+    "gallery": [
+      "https://picsum.photos/seed/product17a/800/800",
+      "https://picsum.photos/seed/product17b/800/800",
+      "https://picsum.photos/seed/product17c/800/800",
+      "https://picsum.photos/seed/product17d/800/800"
+    ],
+    "variants": [
+      "Filter",
+      "Kretek"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "sku": "NCG-1018",
+    "name": "Nusantara Gold 18",
+    "category": "Kretek",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1578493676-04071c5f467b?w=900&q=80&sig=18",
+    "gallery": [
+      "https://picsum.photos/seed/product18a/800/800",
+      "https://picsum.photos/seed/product18b/800/800",
+      "https://picsum.photos/seed/product18c/800/800",
+      "https://picsum.photos/seed/product18d/800/800"
+    ],
+    "variants": [
+      "Merah",
+      "Biru",
+      "Mild"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "sku": "NCG-1019",
+    "name": "Tembakau Raja 19",
+    "category": "Filter",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1579493676-04071c5f467b?w=900&q=80&sig=19",
+    "gallery": [
+      "https://picsum.photos/seed/product19a/800/800",
+      "https://picsum.photos/seed/product19b/800/800",
+      "https://picsum.photos/seed/product19c/800/800",
+      "https://picsum.photos/seed/product19d/800/800"
+    ],
+    "variants": [
+      "Original",
+      "Menthol"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "20mg Tar / 1.5mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "sku": "NCG-1020",
+    "name": "Sari Nusa 20",
+    "category": "Mild",
+    "shortDescription": {
+      "id": "Perpaduan tembakau pilihan dan cengkeh terbaik untuk cita rasa autentik yang khas.",
+      "en": "A blend of selected tobacco and premium cloves for a distinctive authentic taste."
+    },
+    "description": {
+      "id": "Diproduksi dengan proses fermentasi tradisional yang dipadukan teknologi modern, produk ini menghadirkan keseimbangan rasa yang kaya, aroma cengkeh yang khas, serta kualitas konsisten di setiap batangnya. Setiap tahap produksi diawasi ketat oleh tim quality control berpengalaman.",
+      "en": "Produced using a traditional fermentation process combined with modern technology, this product delivers a rich flavor balance, distinctive clove aroma, and consistent quality in every stick. Every production stage is closely monitored by an experienced quality control team."
+    },
+    "image": "https://images.unsplash.com/photo-1580493676-04071c5f467b?w=900&q=80&sig=20",
+    "gallery": [
+      "https://picsum.photos/seed/product20a/800/800",
+      "https://picsum.photos/seed/product20b/800/800",
+      "https://picsum.photos/seed/product20c/800/800",
+      "https://picsum.photos/seed/product20d/800/800"
+    ],
+    "variants": [
+      "Filter",
+      "Kretek"
+    ],
+    "weight": "20 batang / bungkus",
+    "composition": {
+      "id": "Tembakau pilihan, cengkeh premium, saus rempah khas.",
+      "en": "Selected tobacco, premium cloves, signature spice sauce."
+    },
+    "specification": {
+      "length": "84mm",
+      "diameter": "7.9mm",
+      "tarNicotine": "32mg Tar / 2.3mg Nikotin",
+      "packaging": "Soft Pack / Box"
+    },
+    "faq": [
+      {
+        "q": {
+          "id": "Apakah produk ini tersedia di seluruh Indonesia?",
+          "en": "Is this product available throughout Indonesia?"
+        },
+        "a": {
+          "id": "Ya, produk ini didistribusikan melalui jaringan distributor resmi di seluruh Indonesia.",
+          "en": "Yes, this product is distributed through official distributor networks throughout Indonesia."
+        }
+      },
+      {
+        "q": {
+          "id": "Bagaimana cara membedakan produk asli?",
+          "en": "How can I identify an authentic product?"
+        },
+        "a": {
+          "id": "Setiap kemasan dilengkapi pita cukai resmi dan kode produksi unik.",
+          "en": "Every package includes an official excise stamp and a unique production code."
+        }
+      }
+    ]
+  }
+]

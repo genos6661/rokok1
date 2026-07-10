@@ -1,0 +1,230 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang Kami",
+    "products": "Produk",
+    "brands": "Merek",
+    "gallery": "Galeri",
+    "news": "Berita",
+    "career": "Karier",
+    "csr": "CSR",
+    "publicInfo": "Informasi Publik",
+    "contact": "Kontak",
+    "onlineStore": "Toko Online",
+    "faq": "FAQ",
+    "sustainability": "Keberlanjutan",
+    "certification": "Sertifikasi",
+    "downloadCenter": "Pusat Unduhan",
+    "boardOfDirectors": "Dewan Direksi"
+  },
+  "hero": {
+    "tagline": "Warisan Kualitas Sejak 1952",
+    "title1": "Menenun Tradisi,",
+    "title2": "Menjaga Kualitas.",
+    "subtitle": "Kami menggabungkan warisan cita rasa Nusantara dengan standar produksi kelas dunia untuk menghadirkan produk terbaik bagi konsumen.",
+    "cta1": "Jelajahi Produk",
+    "cta2": "Tentang Perusahaan",
+    "scroll": "Gulir ke bawah"
+  },
+  "common": {
+    "readMore": "Selengkapnya",
+    "viewAll": "Lihat Semua",
+    "viewDetail": "Lihat Detail",
+    "comingSoon": "Segera Hadir",
+    "buyNow": "Beli Sekarang",
+    "apply": "Lamar Sekarang",
+    "download": "Unduh",
+    "search": "Cari",
+    "category": "Kategori",
+    "all": "Semua",
+    "loading": "Memuat",
+    "backHome": "Kembali ke Beranda",
+    "sendMessage": "Kirim Pesan",
+    "learnMore": "Pelajari Lebih Lanjut",
+    "share": "Bagikan",
+    "relatedProduct": "Produk Terkait",
+    "relatedArticle": "Artikel Terkait",
+    "specification": "Spesifikasi",
+    "composition": "Komposisi",
+    "weight": "Berat",
+    "sku": "SKU",
+    "variant": "Varian",
+    "brochure": "Unduh Brosur",
+    "name": "Nama",
+    "email": "Email",
+    "message": "Pesan",
+    "subject": "Subjek",
+    "phone": "Telepon",
+    "office": "Kantor Pusat",
+    "factory": "Pabrik"
+  },
+  "home": {
+    "highlightTag": "Mengapa Kami",
+    "highlightTitle": "Keunggulan yang Membedakan Kami",
+    "productTag": "Produk Unggulan",
+    "productTitle": "Cita Rasa Pilihan Bangsa",
+    "factoryTag": "Fasilitas Produksi",
+    "factoryTitle": "Pabrik Berstandar Internasional",
+    "factoryDesc": "Fasilitas produksi seluas 45 hektar dengan teknologi mutakhir dan kontrol kualitas ketat di setiap tahap produksi.",
+    "timelineTag": "Perjalanan Kami",
+    "timelineTitle": "Tujuh Dekade Perjalanan",
+    "statsTag": "Angka Berbicara",
+    "statsTitle": "Pencapaian Perusahaan",
+    "galleryTag": "Momen Kami",
+    "galleryTitle": "Sekilas Aktivitas Perusahaan",
+    "newsTag": "Kabar Terbaru",
+    "newsTitle": "Berita & Wawasan",
+    "partnerTag": "Kemitraan",
+    "partnerTitle": "Dipercaya Mitra Terbaik",
+    "testimonialTag": "Testimoni",
+    "testimonialTitle": "Apa Kata Mereka",
+    "ctaTitle": "Bergabunglah Dalam Perjalanan Kami",
+    "ctaDesc": "Temukan peluang karier, kemitraan, dan produk berkualitas dari perusahaan yang telah dipercaya lebih dari 70 tahun.",
+    "ctaButton": "Hubungi Kami"
+  },
+  "about": {
+    "heroTag": "Tentang Perusahaan",
+    "heroTitle": "Mengenal Lebih Dekat Kami",
+    "overviewTag": "Company Overview",
+    "overviewTitle": "Perusahaan Warisan Bangsa",
+    "overviewDesc": "Nusantara Cigarette Group berdiri sejak 1952 sebagai produsen rokok kretek yang mengedepankan cita rasa autentik Nusantara. Kini kami telah bertransformasi menjadi grup perusahaan modern dengan jaringan distribusi nasional dan ekspor ke lebih dari 15 negara.",
+    "historyTag": "Sejarah",
+    "historyTitle": "Perjalanan Panjang Penuh Dedikasi",
+    "visionTitle": "Visi",
+    "vision": "Menjadi produsen tembakau terkemuka di Asia Tenggara yang dikenal atas kualitas, inovasi, dan tanggung jawab sosial.",
+    "missionTitle": "Misi",
+    "mission1": "Menghadirkan produk berkualitas tinggi dengan standar keamanan terbaik.",
+    "mission2": "Mendorong pertumbuhan ekonomi petani tembakau dan cengkeh lokal.",
+    "mission3": "Menerapkan praktik produksi yang bertanggung jawab dan berkelanjutan.",
+    "mission4": "Membangun budaya kerja yang profesional, inklusif, dan inovatif.",
+    "valuesTag": "Nilai Inti",
+    "valuesTitle": "Core Values Perusahaan",
+    "cultureTag": "Budaya Kerja",
+    "cultureTitle": "Corporate Culture",
+    "cultureDesc": "Kami membangun lingkungan kerja yang menjunjung integritas, kolaborasi, dan penghargaan terhadap setiap kontribusi karyawan di seluruh lini produksi maupun manajemen.",
+    "factoryTag": "Fasilitas",
+    "factoryTitle": "Factory Overview",
+    "factoryDesc": "Pabrik kami dilengkapi lini produksi otomatis dan semi-otomatis dengan kapasitas produksi lebih dari 2 miliar batang per tahun, didukung laboratorium quality control internal.",
+    "processTag": "Proses Produksi",
+    "processTitle": "Manufacturing Process",
+    "qualityTag": "Komitmen Kualitas",
+    "qualityTitle": "Quality Commitment",
+    "qualityDesc": "Setiap batch produksi melalui lebih dari 20 titik pemeriksaan kualitas sebelum didistribusikan, memastikan konsistensi rasa dan keamanan produk."
+  },
+  "products": {
+    "heroTag": "Katalog Produk",
+    "heroTitle": "Produk Unggulan Kami",
+    "heroDesc": "Jelajahi rangkaian produk kami yang diproduksi dengan standar kualitas tertinggi.",
+    "filterAll": "Semua Produk",
+    "notice": "Pembelian online belum tersedia. Fitur e-commerce sedang dalam pengembangan.",
+    "faqTitle": "Pertanyaan Umum Produk"
+  },
+  "productDetail": {
+    "back": "Kembali ke Produk",
+    "information": "Informasi Produk",
+    "downloadBrochure": "Unduh Brosur Produk"
+  },
+  "brands": {
+    "heroTag": "Portofolio Merek",
+    "heroTitle": "Merek-Merek Kami",
+    "heroDesc": "Beragam merek yang telah menjadi bagian dari perjalanan konsumen Indonesia selama puluhan tahun."
+  },
+  "news": {
+    "heroTag": "Berita & Media",
+    "heroTitle": "Berita Terbaru",
+    "searchPlaceholder": "Cari artikel..."
+  },
+  "article": {
+    "back": "Kembali ke Berita",
+    "readingTime": "menit baca",
+    "by": "Oleh"
+  },
+  "gallery": {
+    "heroTag": "Dokumentasi",
+    "heroTitle": "Galeri Perusahaan"
+  },
+  "career": {
+    "heroTag": "Bergabung Bersama Kami",
+    "heroTitle": "Peluang Karier",
+    "heroDesc": "Kembangkan potensi Anda bersama perusahaan yang telah dipercaya lebih dari 70 tahun.",
+    "location": "Lokasi",
+    "type": "Tipe",
+    "deadline": "Batas Lamaran"
+  },
+  "board": {
+    "heroTag": "Kepemimpinan",
+    "heroTitle": "Dewan Direksi"
+  },
+  "publicInfo": {
+    "heroTag": "Transparansi",
+    "heroTitle": "Informasi Publik",
+    "heroDesc": "Akses dokumen resmi perusahaan termasuk laporan tahunan, laporan keuangan, dan siaran pers."
+  },
+  "csr": {
+    "heroTag": "Tanggung Jawab Sosial",
+    "heroTitle": "Corporate Social Responsibility",
+    "heroDesc": "Komitmen kami terhadap masyarakat dan lingkungan melalui berbagai program berkelanjutan.",
+    "programsTitle": "Program CSR Kami"
+  },
+  "sustainability": {
+    "heroTag": "Keberlanjutan",
+    "heroTitle": "Sustainability",
+    "heroDesc": "Komitmen kami terhadap prinsip Environmental, Social, dan Governance (ESG).",
+    "environmental": "Environmental",
+    "environmentalDesc": "Pengelolaan limbah produksi, efisiensi energi, dan program penghijauan di sekitar area pabrik.",
+    "social": "Social",
+    "socialDesc": "Pemberdayaan petani tembakau, program kesehatan masyarakat, dan pengembangan pendidikan lokal.",
+    "governance": "Governance",
+    "governanceDesc": "Tata kelola perusahaan yang transparan, etis, dan patuh terhadap regulasi yang berlaku."
+  },
+  "certification": {
+    "heroTag": "Standar & Pengakuan",
+    "heroTitle": "Sertifikasi & Penghargaan",
+    "isoTitle": "Sertifikasi ISO",
+    "awardsTitle": "Penghargaan"
+  },
+  "contact": {
+    "heroTag": "Hubungi Kami",
+    "heroTitle": "Mari Terhubung",
+    "formTitle": "Kirimkan Pesan Anda",
+    "infoTitle": "Informasi Kontak",
+    "mapPlaceholder": "Peta Lokasi (Placeholder)"
+  },
+  "faq": {
+    "heroTag": "Bantuan",
+    "heroTitle": "Pertanyaan yang Sering Diajukan"
+  },
+  "download": {
+    "heroTag": "Pusat Unduhan",
+    "heroTitle": "Download Center",
+    "heroDesc": "Unduh dokumen resmi perusahaan kami."
+  },
+  "comingSoon": {
+    "title": "E-Commerce Sedang Dalam Pengembangan",
+    "desc": "Kami sedang membangun pengalaman belanja online terbaik untuk Anda. Nantikan peluncurannya segera.",
+    "back": "Kembali ke Beranda",
+    "days": "Hari",
+    "hours": "Jam",
+    "minutes": "Menit",
+    "seconds": "Detik"
+  },
+  "notFound": {
+    "title": "Halaman Tidak Ditemukan",
+    "desc": "Halaman yang Anda cari tidak tersedia atau telah dipindahkan."
+  },
+  "footer": {
+    "desc": "Produsen rokok terkemuka Indonesia yang menggabungkan warisan tradisi dengan standar produksi kelas dunia sejak 1952.",
+    "company": "Perusahaan",
+    "quickLinks": "Tautan Cepat",
+    "productsTitle": "Produk",
+    "newsTitle": "Berita",
+    "newsletterTitle": "Newsletter",
+    "newsletterDesc": "Berlangganan untuk mendapatkan berita dan informasi terbaru dari kami.",
+    "newsletterPlaceholder": "Alamat email Anda",
+    "subscribe": "Berlangganan",
+    "followUs": "Ikuti Kami",
+    "copyright": "Seluruh hak cipta dilindungi.",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat & Ketentuan"
+  }
+}

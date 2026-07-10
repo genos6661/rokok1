@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": {
+      "id": "Program Kemitraan Petani Tembakau",
+      "en": "Tobacco Farmer Partnership Program"
+    },
+    "desc": {
+      "id": "Pendampingan dan pelatihan bagi lebih dari 5.000 petani mitra di Jawa Timur.",
+      "en": "Mentoring and training for more than 5,000 partner farmers in East Java."
+    },
+    "image": "https://picsum.photos/seed/csr1/700/500"
+  },
+  {
+    "id": 2,
+    "title": {
+      "id": "Beasiswa Pendidikan Anak Karyawan",
+      "en": "Employee Children Education Scholarship"
+    },
+    "desc": {
+      "id": "Bantuan pendidikan tahunan bagi ratusan anak karyawan berprestasi.",
+      "en": "Annual education assistance for hundreds of high-achieving employees' children."
+    },
+    "image": "https://picsum.photos/seed/csr2/700/500"
+  },
+  {
+    "id": 3,
+    "title": {
+      "id": "Program Kesehatan Masyarakat Sekitar Pabrik",
+      "en": "Community Health Program Around Factory Area"
+    },
+    "desc": {
+      "id": "Layanan kesehatan gratis dan edukasi kesehatan bagi masyarakat sekitar.",
+      "en": "Free healthcare services and health education for surrounding communities."
+    },
+    "image": "https://picsum.photos/seed/csr3/700/500"
+  },
+  {
+    "id": 4,
+    "title": {
+      "id": "Penghijauan dan Konservasi Lingkungan",
+      "en": "Reforestation and Environmental Conservation"
+    },
+    "desc": {
+      "id": "Penanaman lebih dari 50.000 pohon di area penyangga pabrik.",
+      "en": "Planting more than 50,000 trees in factory buffer zones."
+    },
+    "image": "https://picsum.photos/seed/csr4/700/500"
+  }
+]

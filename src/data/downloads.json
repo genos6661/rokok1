@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": {
+      "id": "Company Profile 2026",
+      "en": "Company Profile 2026"
+    },
+    "category": "Company Profile",
+    "size": "4.2 MB",
+    "file": "#"
+  },
+  {
+    "id": 2,
+    "title": {
+      "id": "Katalog Produk Lengkap",
+      "en": "Full Product Catalog"
+    },
+    "category": "Catalog",
+    "size": "8.5 MB",
+    "file": "#"
+  },
+  {
+    "id": 3,
+    "title": {
+      "id": "Laporan Tahunan 2025",
+      "en": "Annual Report 2025"
+    },
+    "category": "Annual Report",
+    "size": "12.1 MB",
+    "file": "#"
+  },
+  {
+    "id": 4,
+    "title": {
+      "id": "Laporan Keberlanjutan 2025",
+      "en": "Sustainability Report 2025"
+    },
+    "category": "Sustainability Report",
+    "size": "9.8 MB",
+    "file": "#"
+  },
+  {
+    "id": 5,
+    "title": {
+      "id": "Brosur Merek Unggulan",
+      "en": "Flagship Brand Brochure"
+    },
+    "category": "Brochure",
+    "size": "3.1 MB",
+    "file": "#"
+  }
+]

@@ -1,0 +1,230 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "brands": "Brands",
+    "gallery": "Gallery",
+    "news": "News",
+    "career": "Career",
+    "csr": "CSR",
+    "publicInfo": "Public Information",
+    "contact": "Contact",
+    "onlineStore": "Online Store",
+    "faq": "FAQ",
+    "sustainability": "Sustainability",
+    "certification": "Certification",
+    "downloadCenter": "Download Center",
+    "boardOfDirectors": "Board of Directors"
+  },
+  "hero": {
+    "tagline": "A Legacy of Quality Since 1952",
+    "title1": "Weaving Tradition,",
+    "title2": "Preserving Quality.",
+    "subtitle": "We blend the heritage of Nusantara's authentic taste with world-class production standards to deliver the finest products to consumers.",
+    "cta1": "Explore Products",
+    "cta2": "About the Company",
+    "scroll": "Scroll down"
+  },
+  "common": {
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "viewDetail": "View Detail",
+    "comingSoon": "Coming Soon",
+    "buyNow": "Buy Now",
+    "apply": "Apply Now",
+    "download": "Download",
+    "search": "Search",
+    "category": "Category",
+    "all": "All",
+    "loading": "Loading",
+    "backHome": "Back to Home",
+    "sendMessage": "Send Message",
+    "learnMore": "Learn More",
+    "share": "Share",
+    "relatedProduct": "Related Products",
+    "relatedArticle": "Related Articles",
+    "specification": "Specification",
+    "composition": "Composition",
+    "weight": "Weight",
+    "sku": "SKU",
+    "variant": "Variant",
+    "brochure": "Download Brochure",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "subject": "Subject",
+    "phone": "Phone",
+    "office": "Head Office",
+    "factory": "Factory"
+  },
+  "home": {
+    "highlightTag": "Why Choose Us",
+    "highlightTitle": "What Sets Us Apart",
+    "productTag": "Featured Products",
+    "productTitle": "The Nation's Favorite Taste",
+    "factoryTag": "Production Facility",
+    "factoryTitle": "World-Class Manufacturing Plant",
+    "factoryDesc": "A 45-hectare production facility equipped with cutting-edge technology and strict quality control at every stage of production.",
+    "timelineTag": "Our Journey",
+    "timelineTitle": "Seven Decades of Progress",
+    "statsTag": "By The Numbers",
+    "statsTitle": "Company Achievements",
+    "galleryTag": "Our Moments",
+    "galleryTitle": "A Glimpse Into Our Company",
+    "newsTag": "Latest Updates",
+    "newsTitle": "News & Insights",
+    "partnerTag": "Partnership",
+    "partnerTitle": "Trusted by Leading Partners",
+    "testimonialTag": "Testimonials",
+    "testimonialTitle": "What They Say",
+    "ctaTitle": "Join Us On Our Journey",
+    "ctaDesc": "Discover career opportunities, partnerships, and quality products from a company trusted for over 70 years.",
+    "ctaButton": "Contact Us"
+  },
+  "about": {
+    "heroTag": "About the Company",
+    "heroTitle": "Get to Know Us Better",
+    "overviewTag": "Company Overview",
+    "overviewTitle": "A National Heritage Company",
+    "overviewDesc": "Nusantara Cigarette Group was established in 1952 as a kretek cigarette producer championing the authentic taste of Nusantara. Today we have grown into a modern corporate group with nationwide distribution and exports to over 15 countries.",
+    "historyTag": "History",
+    "historyTitle": "A Long Journey of Dedication",
+    "visionTitle": "Vision",
+    "vision": "To become the leading tobacco producer in Southeast Asia, recognized for quality, innovation, and social responsibility.",
+    "missionTitle": "Mission",
+    "mission1": "Delivering high-quality products with the best safety standards.",
+    "mission2": "Driving economic growth for local tobacco and clove farmers.",
+    "mission3": "Implementing responsible and sustainable production practices.",
+    "mission4": "Building a professional, inclusive, and innovative work culture.",
+    "valuesTag": "Core Values",
+    "valuesTitle": "Our Core Values",
+    "cultureTag": "Work Culture",
+    "cultureTitle": "Corporate Culture",
+    "cultureDesc": "We foster a work environment that upholds integrity, collaboration, and appreciation for every employee's contribution across production and management.",
+    "factoryTag": "Facilities",
+    "factoryTitle": "Factory Overview",
+    "factoryDesc": "Our factory is equipped with automatic and semi-automatic production lines with a capacity of over 2 billion sticks per year, supported by an internal quality control laboratory.",
+    "processTag": "Production Process",
+    "processTitle": "Manufacturing Process",
+    "qualityTag": "Quality Commitment",
+    "qualityTitle": "Quality Commitment",
+    "qualityDesc": "Every production batch passes through more than 20 quality checkpoints before distribution, ensuring consistent taste and product safety."
+  },
+  "products": {
+    "heroTag": "Product Catalog",
+    "heroTitle": "Our Featured Products",
+    "heroDesc": "Explore our range of products manufactured to the highest quality standards.",
+    "filterAll": "All Products",
+    "notice": "Online purchasing is not yet available. Our e-commerce feature is under development.",
+    "faqTitle": "Product FAQ"
+  },
+  "productDetail": {
+    "back": "Back to Products",
+    "information": "Product Information",
+    "downloadBrochure": "Download Product Brochure"
+  },
+  "brands": {
+    "heroTag": "Brand Portfolio",
+    "heroTitle": "Our Brands",
+    "heroDesc": "A diverse range of brands that have been part of Indonesian consumers' journey for decades."
+  },
+  "news": {
+    "heroTag": "News & Media",
+    "heroTitle": "Latest News",
+    "searchPlaceholder": "Search articles..."
+  },
+  "article": {
+    "back": "Back to News",
+    "readingTime": "min read",
+    "by": "By"
+  },
+  "gallery": {
+    "heroTag": "Documentation",
+    "heroTitle": "Company Gallery"
+  },
+  "career": {
+    "heroTag": "Join Us",
+    "heroTitle": "Career Opportunities",
+    "heroDesc": "Grow your potential with a company trusted for more than 70 years.",
+    "location": "Location",
+    "type": "Type",
+    "deadline": "Application Deadline"
+  },
+  "board": {
+    "heroTag": "Leadership",
+    "heroTitle": "Board of Directors"
+  },
+  "publicInfo": {
+    "heroTag": "Transparency",
+    "heroTitle": "Public Information",
+    "heroDesc": "Access official company documents including annual reports, financial reports, and press releases."
+  },
+  "csr": {
+    "heroTag": "Social Responsibility",
+    "heroTitle": "Corporate Social Responsibility",
+    "heroDesc": "Our commitment to society and the environment through various sustainable programs.",
+    "programsTitle": "Our CSR Programs"
+  },
+  "sustainability": {
+    "heroTag": "Sustainability",
+    "heroTitle": "Sustainability",
+    "heroDesc": "Our commitment to Environmental, Social, and Governance (ESG) principles.",
+    "environmental": "Environmental",
+    "environmentalDesc": "Production waste management, energy efficiency, and reforestation programs around factory areas.",
+    "social": "Social",
+    "socialDesc": "Empowering tobacco farmers, public health programs, and local education development.",
+    "governance": "Governance",
+    "governanceDesc": "Transparent, ethical corporate governance compliant with applicable regulations."
+  },
+  "certification": {
+    "heroTag": "Standards & Recognition",
+    "heroTitle": "Certifications & Awards",
+    "isoTitle": "ISO Certifications",
+    "awardsTitle": "Awards"
+  },
+  "contact": {
+    "heroTag": "Contact Us",
+    "heroTitle": "Let's Connect",
+    "formTitle": "Send Us a Message",
+    "infoTitle": "Contact Information",
+    "mapPlaceholder": "Location Map (Placeholder)"
+  },
+  "faq": {
+    "heroTag": "Help Center",
+    "heroTitle": "Frequently Asked Questions"
+  },
+  "download": {
+    "heroTag": "Resources",
+    "heroTitle": "Download Center",
+    "heroDesc": "Download our official company documents."
+  },
+  "comingSoon": {
+    "title": "E-Commerce Under Development",
+    "desc": "We are building the best online shopping experience for you. Stay tuned for the launch.",
+    "back": "Back to Home",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "desc": "The page you are looking for is unavailable or has been moved."
+  },
+  "footer": {
+    "desc": "Indonesia's leading cigarette manufacturer, blending the heritage of tradition with world-class production standards since 1952.",
+    "company": "Company",
+    "quickLinks": "Quick Links",
+    "productsTitle": "Products",
+    "newsTitle": "News",
+    "newsletterTitle": "Newsletter",
+    "newsletterDesc": "Subscribe to receive the latest news and updates from us.",
+    "newsletterPlaceholder": "Your email address",
+    "subscribe": "Subscribe",
+    "followUs": "Follow Us",
+    "copyright": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  }
+}

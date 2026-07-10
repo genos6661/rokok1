@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "ISO 9001:2015",
+    "desc": {
+      "id": "Sistem Manajemen Mutu",
+      "en": "Quality Management System"
+    },
+    "logo": "https://placehold.co/200x200/ffffff/9c1f28?text=ISO+9001"
+  },
+  {
+    "id": 2,
+    "name": "ISO 14001:2015",
+    "desc": {
+      "id": "Sistem Manajemen Lingkungan",
+      "en": "Environmental Management System"
+    },
+    "logo": "https://placehold.co/200x200/ffffff/9c1f28?text=ISO+14001"
+  },
+  {
+    "id": 3,
+    "name": "ISO 45001:2018",
+    "desc": {
+      "id": "Keselamatan & Kesehatan Kerja",
+      "en": "Occupational Health & Safety"
+    },
+    "logo": "https://placehold.co/200x200/ffffff/9c1f28?text=ISO+45001"
+  },
+  {
+    "id": 4,
+    "name": "HALAL MUI",
+    "desc": {
+      "id": "Sertifikasi Halal",
+      "en": "Halal Certification"
+    },
+    "logo": "https://placehold.co/200x200/ffffff/9c1f28?text=HALAL"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": {
+      "id": "Staff Produksi",
+      "en": "Production Staff"
+    },
+    "department": "Production",
+    "location": "Kediri, Jawa Timur",
+    "type": "Full-time",
+    "deadline": "2026-09-30",
+    "description": {
+      "id": "Kami mencari individu yang berdedikasi tinggi untuk bergabung dengan tim kami dan berkontribusi dalam pertumbuhan perusahaan.",
+      "en": "We are looking for highly dedicated individuals to join our team and contribute to the company's growth."
+    }
+  },
+  {
+    "id": 2,
+    "title": {
+      "id": "Quality Control Analyst",
+      "en": "Quality Control Analyst"
+    },
+    "department": "Quality Assurance",
+    "location": "Jakarta",
+    "type": "Contract",
+    "deadline": "2026-09-30",
+    "description": {
+      "id": "Kami mencari individu yang berdedikasi tinggi untuk bergabung dengan tim kami dan berkontribusi dalam pertumbuhan perusahaan.",
+      "en": "We are looking for highly dedicated individuals to join our team and contribute to the company's growth."
+    }
+  },
+  {
+    "id": 3,
+    "title": {
+      "id": "Sales Executive",
+      "en": "Sales Executive"
+    },
+    "department": "Sales",
+    "location": "Kediri, Jawa Timur",
+    "type": "Contract",
+    "deadline": "2026-09-30",
+    "description": {
+      "id": "Kami mencari individu yang berdedikasi tinggi untuk bergabung dengan tim kami dan berkontribusi dalam pertumbuhan perusahaan.",
+      "en": "We are looking for highly dedicated individuals to join our team and contribute to the company's growth."
+    }
+  },
+  {
+    "id": 4,
+    "title": {
+      "id": "Digital Marketing Specialist",
+      "en": "Digital Marketing Specialist"
+    },
+    "department": "Marketing",
+    "location": "Jakarta",
+    "type": "Full-time",
+    "deadline": "2026-09-30",
+    "description": {
+      "id": "Kami mencari individu yang berdedikasi tinggi untuk bergabung dengan tim kami dan berkontribusi dalam pertumbuhan perusahaan.",
+      "en": "We are looking for highly dedicated individuals to join our team and contribute to the company's growth."
+    }
+  },
+  {
+    "id": 5,
+    "title": {
+      "id": "HR Business Partner",
+      "en": "HR Business Partner"
+    },
+    "department": "Human Resources",
+    "location": "Kediri, Jawa Timur",
+    "type": "Contract",
+    "deadline": "2026-09-30",
+    "description": {
+      "id": "Kami mencari individu yang berdedikasi tinggi untuk bergabung dengan tim kami dan berkontribusi dalam pertumbuhan perusahaan.",
+      "en": "We are looking for highly dedicated individuals to join our team and contribute to the company's growth."
+    }
+  },
+  {
+    "id": 6,
+    "title": {
+      "id": "Supply Chain Officer",
+      "en": "Supply Chain Officer"
+    },
+    "department": "Logistics",
+    "location": "Jakarta",
+    "type": "Contract",
+    "deadline": "2026-09-30",
+    "description": {
+      "id": "Kami mencari individu yang berdedikasi tinggi untuk bergabung dengan tim kami dan berkontribusi dalam pertumbuhan perusahaan.",
+      "en": "We are looking for highly dedicated individuals to join our team and contribute to the company's growth."
+    }
+  }
+]

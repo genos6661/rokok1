@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery1/640/530",
+    "caption": {
+      "id": "Dokumentasi Products 1",
+      "en": "Products Documentation 1"
+    }
+  },
+  {
+    "id": 2,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery2/680/560",
+    "caption": {
+      "id": "Dokumentasi CSR 2",
+      "en": "CSR Documentation 2"
+    }
+  },
+  {
+    "id": 3,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery3/720/590",
+    "caption": {
+      "id": "Dokumentasi Events 3",
+      "en": "Events Documentation 3"
+    }
+  },
+  {
+    "id": 4,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery4/760/620",
+    "caption": {
+      "id": "Dokumentasi Awards 4",
+      "en": "Awards Documentation 4"
+    }
+  },
+  {
+    "id": 5,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery5/600/650",
+    "caption": {
+      "id": "Dokumentasi Office 5",
+      "en": "Office Documentation 5"
+    }
+  },
+  {
+    "id": 6,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery6/640/680",
+    "caption": {
+      "id": "Dokumentasi Factory 6",
+      "en": "Factory Documentation 6"
+    }
+  },
+  {
+    "id": 7,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery7/680/500",
+    "caption": {
+      "id": "Dokumentasi Products 7",
+      "en": "Products Documentation 7"
+    }
+  },
+  {
+    "id": 8,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery8/720/530",
+    "caption": {
+      "id": "Dokumentasi CSR 8",
+      "en": "CSR Documentation 8"
+    }
+  },
+  {
+    "id": 9,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery9/760/560",
+    "caption": {
+      "id": "Dokumentasi Events 9",
+      "en": "Events Documentation 9"
+    }
+  },
+  {
+    "id": 10,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery10/600/590",
+    "caption": {
+      "id": "Dokumentasi Awards 10",
+      "en": "Awards Documentation 10"
+    }
+  },
+  {
+    "id": 11,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery11/640/620",
+    "caption": {
+      "id": "Dokumentasi Office 11",
+      "en": "Office Documentation 11"
+    }
+  },
+  {
+    "id": 12,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery12/680/650",
+    "caption": {
+      "id": "Dokumentasi Factory 12",
+      "en": "Factory Documentation 12"
+    }
+  },
+  {
+    "id": 13,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery13/720/680",
+    "caption": {
+      "id": "Dokumentasi Products 13",
+      "en": "Products Documentation 13"
+    }
+  },
+  {
+    "id": 14,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery14/760/500",
+    "caption": {
+      "id": "Dokumentasi CSR 14",
+      "en": "CSR Documentation 14"
+    }
+  },
+  {
+    "id": 15,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery15/600/530",
+    "caption": {
+      "id": "Dokumentasi Events 15",
+      "en": "Events Documentation 15"
+    }
+  },
+  {
+    "id": 16,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery16/640/560",
+    "caption": {
+      "id": "Dokumentasi Awards 16",
+      "en": "Awards Documentation 16"
+    }
+  },
+  {
+    "id": 17,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery17/680/590",
+    "caption": {
+      "id": "Dokumentasi Office 17",
+      "en": "Office Documentation 17"
+    }
+  },
+  {
+    "id": 18,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery18/720/620",
+    "caption": {
+      "id": "Dokumentasi Factory 18",
+      "en": "Factory Documentation 18"
+    }
+  },
+  {
+    "id": 19,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery19/760/650",
+    "caption": {
+      "id": "Dokumentasi Products 19",
+      "en": "Products Documentation 19"
+    }
+  },
+  {
+    "id": 20,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery20/600/680",
+    "caption": {
+      "id": "Dokumentasi CSR 20",
+      "en": "CSR Documentation 20"
+    }
+  },
+  {
+    "id": 21,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery21/640/500",
+    "caption": {
+      "id": "Dokumentasi Events 21",
+      "en": "Events Documentation 21"
+    }
+  },
+  {
+    "id": 22,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery22/680/530",
+    "caption": {
+      "id": "Dokumentasi Awards 22",
+      "en": "Awards Documentation 22"
+    }
+  },
+  {
+    "id": 23,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery23/720/560",
+    "caption": {
+      "id": "Dokumentasi Office 23",
+      "en": "Office Documentation 23"
+    }
+  },
+  {
+    "id": 24,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery24/760/590",
+    "caption": {
+      "id": "Dokumentasi Factory 24",
+      "en": "Factory Documentation 24"
+    }
+  },
+  {
+    "id": 25,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery25/600/620",
+    "caption": {
+      "id": "Dokumentasi Products 25",
+      "en": "Products Documentation 25"
+    }
+  },
+  {
+    "id": 26,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery26/640/650",
+    "caption": {
+      "id": "Dokumentasi CSR 26",
+      "en": "CSR Documentation 26"
+    }
+  },
+  {
+    "id": 27,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery27/680/680",
+    "caption": {
+      "id": "Dokumentasi Events 27",
+      "en": "Events Documentation 27"
+    }
+  },
+  {
+    "id": 28,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery28/720/500",
+    "caption": {
+      "id": "Dokumentasi Awards 28",
+      "en": "Awards Documentation 28"
+    }
+  },
+  {
+    "id": 29,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery29/760/530",
+    "caption": {
+      "id": "Dokumentasi Office 29",
+      "en": "Office Documentation 29"
+    }
+  },
+  {
+    "id": 30,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery30/600/560",
+    "caption": {
+      "id": "Dokumentasi Factory 30",
+      "en": "Factory Documentation 30"
+    }
+  },
+  {
+    "id": 31,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery31/640/590",
+    "caption": {
+      "id": "Dokumentasi Products 31",
+      "en": "Products Documentation 31"
+    }
+  },
+  {
+    "id": 32,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery32/680/620",
+    "caption": {
+      "id": "Dokumentasi CSR 32",
+      "en": "CSR Documentation 32"
+    }
+  },
+  {
+    "id": 33,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery33/720/650",
+    "caption": {
+      "id": "Dokumentasi Events 33",
+      "en": "Events Documentation 33"
+    }
+  },
+  {
+    "id": 34,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery34/760/680",
+    "caption": {
+      "id": "Dokumentasi Awards 34",
+      "en": "Awards Documentation 34"
+    }
+  },
+  {
+    "id": 35,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery35/600/500",
+    "caption": {
+      "id": "Dokumentasi Office 35",
+      "en": "Office Documentation 35"
+    }
+  },
+  {
+    "id": 36,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery36/640/530",
+    "caption": {
+      "id": "Dokumentasi Factory 36",
+      "en": "Factory Documentation 36"
+    }
+  },
+  {
+    "id": 37,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery37/680/560",
+    "caption": {
+      "id": "Dokumentasi Products 37",
+      "en": "Products Documentation 37"
+    }
+  },
+  {
+    "id": 38,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery38/720/590",
+    "caption": {
+      "id": "Dokumentasi CSR 38",
+      "en": "CSR Documentation 38"
+    }
+  },
+  {
+    "id": 39,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery39/760/620",
+    "caption": {
+      "id": "Dokumentasi Events 39",
+      "en": "Events Documentation 39"
+    }
+  },
+  {
+    "id": 40,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery40/600/650",
+    "caption": {
+      "id": "Dokumentasi Awards 40",
+      "en": "Awards Documentation 40"
+    }
+  },
+  {
+    "id": 41,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery41/640/680",
+    "caption": {
+      "id": "Dokumentasi Office 41",
+      "en": "Office Documentation 41"
+    }
+  },
+  {
+    "id": 42,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery42/680/500",
+    "caption": {
+      "id": "Dokumentasi Factory 42",
+      "en": "Factory Documentation 42"
+    }
+  },
+  {
+    "id": 43,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery43/720/530",
+    "caption": {
+      "id": "Dokumentasi Products 43",
+      "en": "Products Documentation 43"
+    }
+  },
+  {
+    "id": 44,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery44/760/560",
+    "caption": {
+      "id": "Dokumentasi CSR 44",
+      "en": "CSR Documentation 44"
+    }
+  },
+  {
+    "id": 45,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery45/600/590",
+    "caption": {
+      "id": "Dokumentasi Events 45",
+      "en": "Events Documentation 45"
+    }
+  },
+  {
+    "id": 46,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery46/640/620",
+    "caption": {
+      "id": "Dokumentasi Awards 46",
+      "en": "Awards Documentation 46"
+    }
+  },
+  {
+    "id": 47,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery47/680/650",
+    "caption": {
+      "id": "Dokumentasi Office 47",
+      "en": "Office Documentation 47"
+    }
+  },
+  {
+    "id": 48,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery48/720/680",
+    "caption": {
+      "id": "Dokumentasi Factory 48",
+      "en": "Factory Documentation 48"
+    }
+  },
+  {
+    "id": 49,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery49/760/500",
+    "caption": {
+      "id": "Dokumentasi Products 49",
+      "en": "Products Documentation 49"
+    }
+  },
+  {
+    "id": 50,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery50/600/530",
+    "caption": {
+      "id": "Dokumentasi CSR 50",
+      "en": "CSR Documentation 50"
+    }
+  },
+  {
+    "id": 51,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery51/640/560",
+    "caption": {
+      "id": "Dokumentasi Events 51",
+      "en": "Events Documentation 51"
+    }
+  },
+  {
+    "id": 52,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery52/680/590",
+    "caption": {
+      "id": "Dokumentasi Awards 52",
+      "en": "Awards Documentation 52"
+    }
+  },
+  {
+    "id": 53,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery53/720/620",
+    "caption": {
+      "id": "Dokumentasi Office 53",
+      "en": "Office Documentation 53"
+    }
+  },
+  {
+    "id": 54,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery54/760/650",
+    "caption": {
+      "id": "Dokumentasi Factory 54",
+      "en": "Factory Documentation 54"
+    }
+  },
+  {
+    "id": 55,
+    "category": "Products",
+    "image": "https://picsum.photos/seed/gallery55/600/680",
+    "caption": {
+      "id": "Dokumentasi Products 55",
+      "en": "Products Documentation 55"
+    }
+  },
+  {
+    "id": 56,
+    "category": "CSR",
+    "image": "https://picsum.photos/seed/gallery56/640/500",
+    "caption": {
+      "id": "Dokumentasi CSR 56",
+      "en": "CSR Documentation 56"
+    }
+  },
+  {
+    "id": 57,
+    "category": "Events",
+    "image": "https://picsum.photos/seed/gallery57/680/530",
+    "caption": {
+      "id": "Dokumentasi Events 57",
+      "en": "Events Documentation 57"
+    }
+  },
+  {
+    "id": 58,
+    "category": "Awards",
+    "image": "https://picsum.photos/seed/gallery58/720/560",
+    "caption": {
+      "id": "Dokumentasi Awards 58",
+      "en": "Awards Documentation 58"
+    }
+  },
+  {
+    "id": 59,
+    "category": "Office",
+    "image": "https://picsum.photos/seed/gallery59/760/590",
+    "caption": {
+      "id": "Dokumentasi Office 59",
+      "en": "Office Documentation 59"
+    }
+  },
+  {
+    "id": 60,
+    "category": "Factory",
+    "image": "https://picsum.photos/seed/gallery60/600/620",
+    "caption": {
+      "id": "Dokumentasi Factory 60",
+      "en": "Factory Documentation 60"
+    }
+  }
+]

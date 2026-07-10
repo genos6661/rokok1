@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Kretek Agung",
+    "logo": "https://placehold.co/300x160/0a0a0a/dfc161?text=Kretek%20Agung",
+    "description": {
+      "id": "Merek unggulan yang telah dikenal luas oleh konsumen Indonesia dengan cita rasa khas dan kualitas terjaga.",
+      "en": "A flagship brand widely recognized by Indonesian consumers for its distinctive taste and consistent quality."
+    },
+    "image": "https://picsum.photos/seed/brand1/700/500"
+  },
+  {
+    "id": 2,
+    "name": "Cengkeh Mas",
+    "logo": "https://placehold.co/300x160/0a0a0a/dfc161?text=Cengkeh%20Mas",
+    "description": {
+      "id": "Merek unggulan yang telah dikenal luas oleh konsumen Indonesia dengan cita rasa khas dan kualitas terjaga.",
+      "en": "A flagship brand widely recognized by Indonesian consumers for its distinctive taste and consistent quality."
+    },
+    "image": "https://picsum.photos/seed/brand2/700/500"
+  },
+  {
+    "id": 3,
+    "name": "Nusantara Gold",
+    "logo": "https://placehold.co/300x160/0a0a0a/dfc161?text=Nusantara%20Gold",
+    "description": {
+      "id": "Merek unggulan yang telah dikenal luas oleh konsumen Indonesia dengan cita rasa khas dan kualitas terjaga.",
+      "en": "A flagship brand widely recognized by Indonesian consumers for its distinctive taste and consistent quality."
+    },
+    "image": "https://picsum.photos/seed/brand3/700/500"
+  },
+  {
+    "id": 4,
+    "name": "Tembakau Raja",
+    "logo": "https://placehold.co/300x160/0a0a0a/dfc161?text=Tembakau%20Raja",
+    "description": {
+      "id": "Merek unggulan yang telah dikenal luas oleh konsumen Indonesia dengan cita rasa khas dan kualitas terjaga.",
+      "en": "A flagship brand widely recognized by Indonesian consumers for its distinctive taste and consistent quality."
+    },
+    "image": "https://picsum.photos/seed/brand4/700/500"
+  },
+  {
+    "id": 5,
+    "name": "Sari Nusa",
+    "logo": "https://placehold.co/300x160/0a0a0a/dfc161?text=Sari%20Nusa",
+    "description": {
+      "id": "Merek unggulan yang telah dikenal luas oleh konsumen Indonesia dengan cita rasa khas dan kualitas terjaga.",
+      "en": "A flagship brand widely recognized by Indonesian consumers for its distinctive taste and consistent quality."
+    },
+    "image": "https://picsum.photos/seed/brand5/700/500"
+  },
+  {
+    "id": 6,
+    "name": "Kretek Legend",
+    "logo": "https://placehold.co/300x160/0a0a0a/dfc161?text=Kretek%20Legend",
+    "description": {
+      "id": "Merek unggulan yang telah dikenal luas oleh konsumen Indonesia dengan cita rasa khas dan kualitas terjaga.",
+      "en": "A flagship brand widely recognized by Indonesian consumers for its distinctive taste and consistent quality."
+    },
+    "image": "https://picsum.photos/seed/brand6/700/500"
+  },
+  {
+    "id": 7,
+    "name": "Garuda Kretek",
+    "logo": "https://placehold.co/300x160/0a0a0a/dfc161?text=Garuda%20Kretek",
+    "description": {
+      "id": "Merek unggulan yang telah dikenal luas oleh konsumen Indonesia dengan cita rasa khas dan kualitas terjaga.",
+      "en": "A flagship brand widely recognized by Indonesian consumers for its distinctive taste and consistent quality."
+    },
+    "image": "https://picsum.photos/seed/brand7/700/500"
+  },
+  {
+    "id": 8,
+    "name": "Mahkota Tembakau",
+    "logo": "https://placehold.co/300x160/0a0a0a/dfc161?text=Mahkota%20Tembakau",
+    "description": {
+      "id": "Merek unggulan yang telah dikenal luas oleh konsumen Indonesia dengan cita rasa khas dan kualitas terjaga.",
+      "en": "A flagship brand widely recognized by Indonesian consumers for its distinctive taste and consistent quality."
+    },
+    "image": "https://picsum.photos/seed/brand8/700/500"
+  }
+]

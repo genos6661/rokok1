@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2017",
+      "en": "Best Industry Award 2017"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2017,
+    "image": "https://picsum.photos/seed/award1/500/500"
+  },
+  {
+    "id": 2,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2018",
+      "en": "Best Industry Award 2018"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2018,
+    "image": "https://picsum.photos/seed/award2/500/500"
+  },
+  {
+    "id": 3,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2019",
+      "en": "Best Industry Award 2019"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2019,
+    "image": "https://picsum.photos/seed/award3/500/500"
+  },
+  {
+    "id": 4,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2020",
+      "en": "Best Industry Award 2020"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2020,
+    "image": "https://picsum.photos/seed/award4/500/500"
+  },
+  {
+    "id": 5,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2021",
+      "en": "Best Industry Award 2021"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2021,
+    "image": "https://picsum.photos/seed/award5/500/500"
+  },
+  {
+    "id": 6,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2022",
+      "en": "Best Industry Award 2022"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2022,
+    "image": "https://picsum.photos/seed/award6/500/500"
+  },
+  {
+    "id": 7,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2023",
+      "en": "Best Industry Award 2023"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2023,
+    "image": "https://picsum.photos/seed/award7/500/500"
+  },
+  {
+    "id": 8,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2024",
+      "en": "Best Industry Award 2024"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2024,
+    "image": "https://picsum.photos/seed/award8/500/500"
+  },
+  {
+    "id": 9,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2025",
+      "en": "Best Industry Award 2025"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2025,
+    "image": "https://picsum.photos/seed/award9/500/500"
+  },
+  {
+    "id": 10,
+    "title": {
+      "id": "Penghargaan Industri Terbaik 2026",
+      "en": "Best Industry Award 2026"
+    },
+    "issuer": "Indonesian Industry Council",
+    "year": 2026,
+    "image": "https://picsum.photos/seed/award10/500/500"
+  }
+]

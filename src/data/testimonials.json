@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Andi Saputra",
+    "role": {
+      "id": "Distributor Regional",
+      "en": "Regional Distributor"
+    },
+    "quote": {
+      "id": "Kemitraan dengan perusahaan ini selalu berjalan profesional dan saling menguntungkan.",
+      "en": "Our partnership with this company has always been professional and mutually beneficial."
+    },
+    "photo": "https://picsum.photos/seed/testi1/200/200"
+  },
+  {
+    "name": "Ratna Kumala",
+    "role": {
+      "id": "Mitra Petani Tembakau",
+      "en": "Tobacco Farmer Partner"
+    },
+    "quote": {
+      "id": "Program kemitraan petani sangat membantu meningkatkan kesejahteraan keluarga kami.",
+      "en": "The farmer partnership program has greatly helped improve our family's welfare."
+    },
+    "photo": "https://picsum.photos/seed/testi2/200/200"
+  },
+  {
+    "name": "Yusuf Ibrahim",
+    "role": {
+      "id": "Karyawan Produksi",
+      "en": "Production Employee"
+    },
+    "quote": {
+      "id": "Lingkungan kerja yang aman dan suportif membuat saya bangga menjadi bagian perusahaan ini.",
+      "en": "A safe and supportive work environment makes me proud to be part of this company."
+    },
+    "photo": "https://picsum.photos/seed/testi3/200/200"
+  }
+]
